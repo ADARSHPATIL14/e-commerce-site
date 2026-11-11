@@ -15,7 +15,11 @@
     "test": "vitest run",
     "db:schema": "pnpm --filter @shop/api db:schema",
     "db:seed": "pnpm --filter @shop/api db:seed",
-    "db:reset": "pnpm --filter @shop/api db:reset"
+    "db:reset": "pnpm --filter @shop/api db:reset",
+    "demo": "pnpm --filter @shop/demo dev",
+    "video:capture": "pnpm --filter @shop/video capture",
+    "video:render": "pnpm --filter @shop/video render",
+    "video:studio": "pnpm --filter @shop/video studio"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
@@ -23,6 +27,8 @@
     ]
   },
   "devDependencies": {
+    "playwright-core": "1.48.2",
+    "postcss": "^8.5.32",
     "vitest": "^3"
   }
 }
