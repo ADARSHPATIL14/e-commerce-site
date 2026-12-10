@@ -1,8 +1,10 @@
 node_modules
 dist
 .env
+.env.local
 *.log
 .DS_Store
 .agents/*
 # walkthrough: raw scene recordings are rebuilt by npm run video:capture
 apps/video/public/clips/*.mp4
+.neon
