@@ -35,5 +35,9 @@
     "esbuild@0.25.12": true,
     "esbuild@0.28.1": true,
     "esbuild@0.28.2": true
+  },
+  "dependencies": {
+    "@neon/config": "^1.14.18",
+    "@neon/env": "^2.1.21"
   }
 }
