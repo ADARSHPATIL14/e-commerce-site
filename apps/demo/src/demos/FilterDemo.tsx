@@ -19,14 +19,14 @@ const COLORS = [
 ];
 
 const ALL = [
-  { name: "Plaid Shirt", price: "$34.99", base: "#c8191f" },
-  { name: "Check Shirt", price: "$29.99", base: "#2f5fb0" },
-  { name: "Plaid Shirt", price: "$31.49", base: "#1f7a3a" },
+  { name: "Plaid Shirt", price: "₹3219.08", base: "#c8191f" },
+  { name: "Check Shirt", price: "₹2759.08", base: "#2f5fb0" },
+  { name: "Plaid Shirt", price: "₹2897.08", base: "#1f7a3a" },
 ];
 const RED = [
-  { name: "Plaid Shirt", price: "$34.99", base: "#c8191f" },
-  { name: "Relaxed Plaid", price: "$38.49", base: "#d4262c" },
-  { name: "Classic Plaid", price: "$31.49", base: "#b3141a" },
+  { name: "Plaid Shirt", price: "₹3219.08", base: "#c8191f" },
+  { name: "Relaxed Plaid", price: "₹3541.08", base: "#d4262c" },
+  { name: "Classic Plaid", price: "₹2897.08", base: "#b3141a" },
 ];
 
 async function script(a: Act<S>) {
