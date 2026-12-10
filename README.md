@@ -45,7 +45,7 @@ cp .env.example .env     # set JWT_SECRET to any long random string
 npm install
 npm run db:up            # Postgres in Docker (host port 5433)
 npm run db:reset         # create the tables and load demo products
-npm run dev              # web on :5173, api on :3000
+npm run dev              # web on :5173, api on :3001
 ```
 
 Other commands: `npm run demo`, `npm test`, `npm run typecheck`, `npm run lint`, `npm run build`, `npm run db:down`.
