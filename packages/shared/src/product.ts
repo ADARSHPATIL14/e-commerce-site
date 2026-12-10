@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { PRODUCT_SORTS, REVIEW_SORTS, DEFAULT_PAGE_SIZE } from "./constants";
+import { PRODUCT_SORTS, REVIEW_SORTS, DEFAULT_PAGE_SIZE } from "./constants.ts";
 
 /** Fields shown on product cards and in listings. */
 export const productSchema = z.object({
