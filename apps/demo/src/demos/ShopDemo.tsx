@@ -84,7 +84,7 @@ export function ShopDemo() {
                     </div>
                     <div className="sd-info">
                       <div className="sd-title">MAN PLAID SHIRT</div>
-                      <div className="sd-price">$34.99</div>
+                      <div className="sd-price">₹3219.08</div>
                       <div className="sd-label">Choose size</div>
                       <Segmented items={SIZES} value={s.size} targets={SIZES.map((_, i) => `size-${i}`)} className="sd-sizes" />
                       <Button variant="primary" size="large" data-target="add" className="sd-add">
@@ -106,21 +106,21 @@ export function ShopDemo() {
                           }
                           title="Man Plaid Shirt"
                           subtitle="Medium · Black"
-                          meta="$34.99"
+                          meta="₹3219.08"
                         />
                       </Card>
                       <Card className="sd-summary" gap={10}>
                         <div className="sd-line">
                           <span>Subtotal</span>
-                          <Count value={34.99} format={(n) => `$${n.toFixed(2)}`} />
+                          <Count value={3219.08} format={(n) => `₹${n.toFixed(2)}`} />
                         </div>
                         <div className="sd-line">
                           <span>Delivery Fee</span>
-                          <span>$15</span>
+                          <span>₹1380</span>
                         </div>
                         <div className="sd-line sd-total">
                           <span>Total</span>
-                          <Count value={49.99} format={(n) => `$${n.toFixed(2)}`} />
+                          <Count value={4599.08} format={(n) => `₹${n.toFixed(2)}`} />
                         </div>
                         <Button variant="primary" size="large" data-target="checkout" className="sd-checkout">
                           Go to Checkout
@@ -143,7 +143,7 @@ export function ShopDemo() {
                         }
                         title="Man Plaid Shirt"
                         subtitle="Medium · Black"
-                        meta="$49.99"
+                        meta="₹4599.08"
                       >
                         <Badge tone="success" dot>
                           Placed
