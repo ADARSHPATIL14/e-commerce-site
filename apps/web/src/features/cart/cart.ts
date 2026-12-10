@@ -64,7 +64,9 @@ export const selectCount = (state: CartState) => state.items.reduce((n, i) => n 
 
 // ---- persistence ----
 
-const STORAGE_KEY = "shop.cart.v1";
+const STORAGE_KEY = "shop.cart.v2";
+const LEGACY_STORAGE_KEY = "shop.cart.v1";
+const LEGACY_PRICE_MULTIPLIER = 92;
 
 function isItem(x: unknown): x is CartItem {
   if (typeof x !== "object" || x === null) return false;
@@ -82,10 +84,17 @@ function isItem(x: unknown): x is CartItem {
 
 export function loadCart(): CartState {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const current = localStorage.getItem(STORAGE_KEY);
+    const raw = current ?? localStorage.getItem(LEGACY_STORAGE_KEY);
     if (!raw) return initialCartState;
     const parsed = JSON.parse(raw) as { items?: unknown; promoCode?: unknown };
-    const items = Array.isArray(parsed.items) ? parsed.items.filter(isItem).map((i) => ({ ...i, quantity: clampQty(i.quantity) })) : [];
+    const items = Array.isArray(parsed.items)
+      ? parsed.items.filter(isItem).map((i) => ({
+          ...i,
+          price: current === null ? Math.round(i.price * LEGACY_PRICE_MULTIPLIER * 100) / 100 : i.price,
+          quantity: clampQty(i.quantity),
+        }))
+      : [];
     const promoCode = typeof parsed.promoCode === "string" && parsed.promoCode in PROMO_CODES ? parsed.promoCode : null;
     return { items, promoCode };
   } catch {

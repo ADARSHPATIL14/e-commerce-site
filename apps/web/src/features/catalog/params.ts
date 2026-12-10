@@ -1,7 +1,7 @@
 import { productQuerySchema, type ProductQuery } from "@shop/shared";
 
 export const PRICE_MIN = 0;
-export const PRICE_MAX = 300;
+export const PRICE_MAX = 27600;
 
 /** Read catalog filters from the URL. Invalid values fall back to defaults. */
 export function parseCatalogParams(sp: URLSearchParams): ProductQuery {

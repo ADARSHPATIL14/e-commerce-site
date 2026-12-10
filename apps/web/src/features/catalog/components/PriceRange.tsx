@@ -7,8 +7,8 @@ interface PriceRangeProps {
   onChange: (range: { min: number; max: number }) => void;
 }
 
-const STEP = 5;
-const GAP = 10;
+const STEP = 460;
+const GAP = 920;
 
 const PriceRange = ({ min, max, onChange }: PriceRangeProps) => {
   const span = PRICE_MAX - PRICE_MIN;

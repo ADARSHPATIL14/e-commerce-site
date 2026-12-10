@@ -1,6 +1,6 @@
-/** "$145" for whole amounts, "$29.99" otherwise. */
+/** "₹145" for whole amounts, "₹29.99" otherwise. */
 export function formatPrice(value: number): string {
-  return Number.isInteger(value) ? `$${value}` : `$${value.toFixed(2)}`;
+  return Number.isInteger(value) ? `₹${value}` : `₹${value.toFixed(2)}`;
 }
 
 /** Percentage off, rounded: (price 120, old 150) -> 20. */
