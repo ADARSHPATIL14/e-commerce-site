@@ -46,7 +46,7 @@ describe("selectTotals", () => {
   it("matches the template example: subtotal, -20%, delivery", () => {
     const items = [{ ...shirt }, { ...jeans }, { ...shirt, productId: 3, price: 180 }];
     const t = selectTotals({ items, promoCode: "SHOP20" });
-    expect(t).toEqual({ subtotal: 565, discountPercent: 20, discount: 113, delivery: 1380, total: 1832 });
+    expect(t).toEqual({ subtotal: 565, discountPercent: 20, discount: 113, delivery: 100, total: 552 });
   });
 
   it("multiplies by quantity and counts items", () => {

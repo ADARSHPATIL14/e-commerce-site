@@ -1,7 +1,7 @@
 import { z } from "zod";
 
 export const MAX_QUANTITY = 10;
-export const DELIVERY_FEE = 1380;
+export const DELIVERY_FEE = 100;
 /** Demo promo codes: code -> percent off the subtotal. */
 export const PROMO_CODES: Record<string, number> = { SHOP20: 20 };
 

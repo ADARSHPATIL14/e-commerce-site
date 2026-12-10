@@ -116,11 +116,11 @@ export function ShopDemo() {
                         </div>
                         <div className="sd-line">
                           <span>Delivery Fee</span>
-                          <span>₹1380</span>
+                          <span>₹100</span>
                         </div>
                         <div className="sd-line sd-total">
                           <span>Total</span>
-                          <Count value={4599.08} format={(n) => `₹${n.toFixed(2)}`} />
+                          <Count value={3319.08} format={(n) => `₹${n.toFixed(2)}`} />
                         </div>
                         <Button variant="primary" size="large" data-target="checkout" className="sd-checkout">
                           Go to Checkout
@@ -143,7 +143,7 @@ export function ShopDemo() {
                         }
                         title="Man Plaid Shirt"
                         subtitle="Medium · Black"
-                        meta="₹4599.08"
+                        meta="₹3319.08"
                       >
                         <Badge tone="success" dot>
                           Placed
