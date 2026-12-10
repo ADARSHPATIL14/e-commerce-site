@@ -9,7 +9,7 @@
     "start": "node --env-file=../../.env dist/index.js",
     "db:schema": "docker compose -f ../../docker-compose.yml exec -T db sh -c 'psql -v ON_ERROR_STOP=1 -U $POSTGRES_USER -d $POSTGRES_DB' < db/schema.sql",
     "db:seed": "docker compose -f ../../docker-compose.yml exec -T db sh -c 'psql -v ON_ERROR_STOP=1 -U $POSTGRES_USER -d $POSTGRES_DB' < db/seed.sql",
-    "db:reset": "npm run db:schema && npm run db:seed",
+    "db:reset": "node --env-file=../../.env scripts/db-reset.mjs",
     "typecheck": "tsc --noEmit",
     "lint": "tsc --noEmit"
   },
